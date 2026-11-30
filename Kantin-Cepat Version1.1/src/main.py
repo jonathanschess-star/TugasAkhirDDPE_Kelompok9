@@ -4,23 +4,23 @@ from menu import MENU, recommend
 
 
 def main(page: ft.Page):
-    page.title = "Kantin Cepat"
-    page.theme = ft.Theme(color_scheme_seed=ft.Colors.GREEN)
+    page.title = "GitEat"
+    page.theme = ft.Theme(color_scheme_seed=ft.Colors.BLUE_700)
     page.theme_mode = ft.ThemeMode.LIGHT
-    page.bgcolor = ft.Colors.YELLOW_100
+    page.bgcolor = ft.Colors.WHITE
     page.padding = 0
 
     #teks sebelum diinput harganya.
     budget_field = ft.TextField(
         label="Budget kamu",
-        value="15000",
-        prefix=ft.Text("Rp"),
+        value="0",
+        prefix=ft.Text("Rp "),
         keyboard_type=ft.KeyboardType.NUMBER,
         border=ft.OutlineInputBorder(border_radius=12),
         expand=True,
     )
     spice_dropdown = ft.Dropdown(
-        label="Pedas atau Tidak",
+        label="Rasa",
         value="Bebas",
         options=[
             ft.DropdownOption(text="Bebas"),
@@ -39,10 +39,10 @@ def main(page: ft.Page):
             content=ft.Row(
                 vertical_alignment=ft.CrossAxisAlignment.CENTER,
                 controls=[
-                    ft.Icon(ft.Icons.SCHEDULE, color=ft.Colors.GREEN_700, size=25),
+                    ft.Icon(ft.Icons.SCHEDULE, color=ft.Colors.BLUE_700, size=25),
                     ft.Column(tight=True, spacing=3, controls=[
                         ft.Text("Waktu istirahat terbatas?", weight=ft.FontWeight.BOLD),
-                        ft.Text("Isi dua pilihan, kami bantu pilihkan menu.", color=ft.Colors.GREY_700),
+                        ft.Text("Isi tiga pilihan, kami bantu pilihkan menu.", color=ft.Colors.GREY_700),
                     ]),
                 ],
             ),
@@ -58,7 +58,7 @@ def main(page: ft.Page):
             padding=12,
             border_radius=16,
             bgcolor=ft.Colors.WHITE,
-            border=ft.Border.all(1, ft.Colors.GREEN_100),
+            border=ft.Border.all(1, ft.Colors.BLUE_700),
             content=ft.Row(
                 vertical_alignment=ft.CrossAxisAlignment.CENTER,
                 spacing=14,
@@ -120,14 +120,16 @@ def main(page: ft.Page):
                 #column makan apa hari ini yang hijau
                 padding=ft.Padding.symmetric(horizontal=20, vertical=24),
                 border_radius=22,
-                bgcolor=ft.Colors.GREEN_700,
+                bgcolor=ft.Colors.BLUE_700,
                 content=ft.Column(spacing=8, controls=[
                     ft.Row(spacing=8, controls=[
+                        
                         ft.Icon(ft.Icons.RESTAURANT_MENU, color=ft.Colors.WHITE, size=24),
-                        ft.Text("KANTIN CEPAT", color=ft.Colors.WHITE, size=13, weight=ft.FontWeight.BOLD),
+                        ft.Text("GITEAT", color=ft.Colors.WHITE, size=20, weight=ft.FontWeight.BOLD),
                     ]),
-                    ft.Text("Makan apa\nhari ini?", size=32, color=ft.Colors.WHITE, weight=ft.FontWeight.BOLD),
-                    ft.Text("Temukan pilihan enak tanpa menghabiskan waktu istirahat.", color=ft.Colors.GREEN_50, size=15),
+                    ft.Row(spacing = 249, controls = [
+                        ft.Text("Makan apa\nhari ini?", size=32, color=ft.Colors.WHITE, weight=ft.FontWeight.BOLD),
+                        ft.Image(src="LogoPacil.png", width =100, height = 100)]),
                 ]),
             ),
             #Column cari makanan sesuai budget dan pedas.
@@ -135,7 +137,7 @@ def main(page: ft.Page):
                 padding=20,
                 border_radius=20,
                 bgcolor=ft.Colors.WHITE,
-                border=ft.Border.all(1, ft.Colors.GREEN_100),
+                border=ft.Border.all(1, ft.Colors.BLUE_700),
                 content=ft.Column(spacing=14, controls=[
                     ft.Text("Cari menu", size=20, weight=ft.FontWeight.BOLD),
                     budget_field,
@@ -144,10 +146,10 @@ def main(page: ft.Page):
                         content=ft.Row(
                             alignment=ft.MainAxisAlignment.CENTER,
                             spacing=8,
-                            controls=[ft.Icon(ft.Icons.AUTO_AWESOME), ft.Text("Pilihkan menu")],
+                            controls=[ft.Icon(ft.Icons.SEARCH), ft.Text("Pilihkan menu")],
                         ),
                         on_click=find_food,
-                        bgcolor=ft.Colors.GREEN_700,
+                        bgcolor=ft.Colors.BLUE_700,
                         color=ft.Colors.WHITE,
                     ),
                 ]),
@@ -156,7 +158,6 @@ def main(page: ft.Page):
             ft.Text("Menu dan harga bisa disesuaikan dengan kantinmu.", size=12, color=ft.Colors.GREY_600, text_align=ft.TextAlign.CENTER),
         ],
     )
-#
     page.add(
         ft.SafeArea(
             expand=True,
