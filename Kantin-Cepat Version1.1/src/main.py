@@ -21,7 +21,7 @@ def main(page: ft.Page):
     )
     spice_dropdown = ft.Dropdown(
         label="Rasa",
-        value="Bebas",
+        value="Bebas", 
         options=[
             ft.DropdownOption(text="Bebas"),
             ft.DropdownOption(text="Pedas"),
