@@ -155,7 +155,7 @@ def main(page: ft.Page):
                             controls=[ft.Icon(ft.Icons.SEARCH), ft.Text("Pilihkan menu")],
                         ),
                         on_click=find_food,
-                        bgcolor=ft.Colors.BLUE_700,
+                        bgcolor="#C2410C",
                         color=ft.Colors.WHITE,
                     ),
                 ]),
