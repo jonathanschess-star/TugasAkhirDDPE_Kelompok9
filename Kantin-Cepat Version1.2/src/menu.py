@@ -19,7 +19,7 @@ MENU = [
     MenuItem("Gado-gado Enakk", 12000, "Biasa", "Sayuran segar dengan saus kacang.", "gado_gado.svg"),
     MenuItem("Nasi ayam kecap", 17000, "Biasa", "Ayam kecap manis dengan nasi hangat.", "nasi_ayam.svg"),
     MenuItem("Mie goreng pedas", 15000, "Pedas", "Mie goreng berbumbu dengan rasa pedas.", "mie_goreng.svg"),
-    MenuItem("Sate Pacil 10 Tusuk", 18000, "Biasa", "10 Tusuk Sate Kambing Pacil", "SatePacil.jpg"),
+    MenuItem("Sate Pacil 10 Tusuk", 18000, "Biasa", "Sate Pacil", "SatePacil.jpeg"),
     MenuItem("Jus Alpukat", 8000, "Manis", "Minuman Segar", "mie_ayam.svg")
 ]
 
