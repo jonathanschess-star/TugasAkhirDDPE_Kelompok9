@@ -77,7 +77,7 @@ def main(page: ft.Page):
                 vertical_alignment=ft.CrossAxisAlignment.CENTER,
                 spacing=14,
                 controls=[
-                    ft.Image(src=item.image, width=92, height=92, fit=ft.BoxFit.COVER, border_radius=12),
+                    ft.Image(src=item.image, width=128, height=92, fit=ft.BoxFit.COVER, border_radius=12),
                     ft.Column(expand=True, spacing=5, controls=[
                         ft.Text(f"{index}. {item.name}", size=17, weight=ft.FontWeight.BOLD),
                         ft.Text(item.description, size=13, color=ft.Colors.GREY_700),
