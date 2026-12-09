@@ -206,7 +206,7 @@ def main(page: ft.Page):
                 ]),
             ),
             results,
-            ft.Text("Menu dan harga bisa disesuaikan dengan kantinmu.", size=12, color=ft.Colors.GREY_600, text_align=ft.TextAlign.CENTER),
+            ft.Text("Selamat Menikmati!", size=12, color=ft.Colors.GREY_600, text_align=ft.TextAlign.CENTER),
         ],
     )
     page.add(
