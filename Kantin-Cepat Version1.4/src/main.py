@@ -107,7 +107,7 @@ def main(page: ft.Page):
             results.controls = [ft.Text("Masukkan Harga Minimum dalam angka yang lebih dari negatif.", color=ft.Colors.ERROR)]
             page.update()
             return
-        recommendations, fallback = recommend(budget, spice_dropdown.value, minimum)
+        recommendations = recommend(budget, spice_dropdown.value, minimum)
         if minimum > budget:
             results.controls = [
                 ft.Container(
@@ -150,11 +150,9 @@ def main(page: ft.Page):
                 ]
                 
         else:
-            heading = "Pilihan yang cocok buat kamu" if not fallback else "Pilihan sesuai budget"
+            heading = "Pilihan yang cocok buat kamu"
             description = (
                 "Paling sesuai budget dan preferensimu."
-                if not fallback
-                else "Belum ada yang cocok dengan pilihan pedasmu, jadi ini opsi lain yang masih masuk budget."
             )
             results.controls = [
                 ft.Text(heading, size=19, weight=ft.FontWeight.BOLD),
@@ -217,7 +215,7 @@ def main(page: ft.Page):
             content=ft.Container(
                 expand=True,
                 alignment=ft.Alignment.TOP_CENTER,
-                padding=ft.Padding.symmetric(horizontal=16, vertical=12),
+                padding=ft.Padding.symmetric(horizontal=16, vertical=11),
                 content=ft.Container(max_width=560, expand=True, content=content),
             ),
         )

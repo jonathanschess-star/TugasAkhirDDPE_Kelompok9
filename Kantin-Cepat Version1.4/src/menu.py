@@ -131,7 +131,5 @@ def recommend(budget: int, preference: str, minimum: int) -> tuple[list[MenuItem
     else:
         matched = affordable
 
-    fallback = not matched and bool(affordable) and preference != "Bebas"
-    options = matched
-    options.sort(key=lambda item: (item.price, item.name))
-    return options[:], fallback
+    matched.sort(key=lambda item: (item.price, item.name))
+    return matched[:]
