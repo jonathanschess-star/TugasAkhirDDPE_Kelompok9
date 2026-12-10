@@ -31,5 +31,7 @@ Filter Preferensi Rasa: Menyaring menu berdasarkan kategori rasa (Bebas, Pedas, 
 
 # Nama Anggota dan NPM
 Jonathan jayamanggala Siswanto - 2606805790.
+
 Faris Hasan Rahmani - 2606806401.
+
 Muhammad Redfan Ghaly - 2606859805.
