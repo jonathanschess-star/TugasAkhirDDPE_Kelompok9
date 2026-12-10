@@ -29,7 +29,7 @@ Filter Preferensi Rasa: Menyaring menu berdasarkan kategori rasa (Bebas, Pedas, 
 3. Pilih preferensi Rasa yang diinginkan (Bebas, Pedas, Manis, atau Biasa).
 4. Klik tombol Pilihkan menu, dan daftar menu kantin yang paling sesuai akan langsung muncul berurutan dari harga termurah.
 
-#Nama Anggota dan NPM
+# Nama Anggota dan NPM
 Jonathan jayamanggala Siswanto - 2606805790
 Faris Hasan Rahmani - 2606806401
 Muhammad Redfan Ghaly - 2606859805
