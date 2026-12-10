@@ -1,5 +1,5 @@
 # TugasAkhirDDPE_Kelompok9 
-GitEat, Pilih menu kantin tanpa ribet.
+**GitEat, Pilih menu kantin tanpa ribet.**
 GitEat adalah aplikasi berbasis Python yang menggunakan flet, dirancang khusus untuk membantu mahasiswa Fasilkom menentukan pilihan makanan dan minuman di kantin kampus secara cepat, terukur, dan sesuai dengan anggaran harian serta preferensi rasa mereka.
 
 Untuk memenuhi kebutuhan GUI yang interaktif dan pengelolaan data yang rapi, proyek ini menerapkan beberapa teknologi dan konsep pemrograman di luar materi dasar kelas:
@@ -13,7 +13,7 @@ Cara Kerja di Kode: Pada main.py, komponen antarmuka disusun secara hierarkis me
 # Latar Belakang
 Mahasiswa sering kali memiliki waktu istirahat antar-kelas yang terbatas. Di sisi lain, banyaknya pilihan menu dari berbagai konter kantin membuat mahasiswa sering menghabiskan waktu terlalu lama hanya untuk berkeliling mengecek makanan yang diinginkan dan harga yang sesuai dengan uang saku mereka.
 
-Solusi:Dengan GitEat, waktu pemilihan menu dipangkas dari beberapa menit menjadi kurang dari 10 detik, sehingga waktu istirahat mahasiswa lebih efisien dan pengeluaran harian tetap terkendali.
+**Solusi:** Dengan GitEat, waktu pemilihan menu dipangkas dari beberapa menit menjadi kurang dari 10 detik, sehingga waktu istirahat mahasiswa lebih efisien dan pengeluaran harian tetap terkendali.
 
 # Fitur Utama
 
@@ -21,7 +21,9 @@ Filter Rentang Budget (Minimum & Maksimum): Menampilkan daftar menu yang hargany
 
 Filter Preferensi Rasa: Menyaring menu berdasarkan kategori rasa (Bebas, Pedas, Manis, atau Biasa).
 
-# Fitur Utama
+# Cara Penggunaan Singkat
+**Untuk menjalankan aplikasi ini perlu mengunduh/menginstal library `flet` terlebih dahulu**
+
 1. Masukkan batas maksimal uang yang ingin dibelanjakan pada kolom Budget kamu.
 2. Masukkan batas bawah harga pada kolom Harga Minimum (biarkan 0 jika tidak ada batas bawah).
 3. Pilih preferensi Rasa yang diinginkan (Bebas, Pedas, Manis, atau Biasa).
